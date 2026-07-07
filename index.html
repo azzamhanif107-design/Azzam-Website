@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Azzam | Digital Memory</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- LOADER -->
+<!-- ========================= -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <h1>Azzam Hanif Saputra</h1>
+
+        <div class="loader-bar">
+
+            <span></span>
+
+        </div>
+
+        <p>Loading Digital Memory...</p>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- AUDIO -->
+<!-- ========================= -->
+
+<audio id="hoverSound"
+src="assets/sounds/hover.mp3"></audio>
+
+<audio id="clickSound"
+src="assets/sounds/click.mp3"></audio>
+
+<audio id="closeSound"
+src="assets/sounds/close.mp3"></audio>
+
+<audio id="toggleSound"
+src="assets/sounds/toggle.mp3"></audio>
+
+<!-- ========================= -->
+<!-- CURSOR GLOW -->
+<!-- ========================= -->
+
+<div class="cursor-glow"></div>
+
+<!-- ========================= -->
+<!-- PARTICLES -->
+<!-- ========================= -->
+
+<div id="particles"></div>
+
+<!-- ========================= -->
+<!-- AURORA -->
+<!-- ========================= -->
+
+<div class="aurora aurora-1"></div>
+
+<div class="aurora aurora-2"></div>
+
+<!-- ========================= -->
+<!-- NAVBAR -->
+<!-- ========================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+
+        Azzam Hanif Saputra
+
+    </div>
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#portal">Portal</a>
+
+        <a href="#social">Find Me</a>
+
+    </nav>
+
+    <button id="themeToggle">
+
+        <i class="fa-solid fa-moon"></i>
+
+    </button>
+
+</header>
+
+<!-- ========================= -->
+<!-- HERO -->
+<!-- ========================= -->
+
+<section id="home"
+class="hero">
+
+    <img
+    src="assets/images/hero/hero.webp"
+    class="hero-image">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="hero-small">
+
+            WELCOME TO MY DIGITAL SPACE
+
+        </span>
+
+        <h1>
+
+            AZZAM HANIF
+            <br>
+            PUTRA B.
+
+        </h1>
+
+        <p>
+
+            Sebuah ruang digital
+            berisi foto, kenangan,
+            cerita, dan kata-kata
+            yang pernah kutulis.
+
+        </p>
+
+        <div class="hero-quote">
+
+            "Every memory deserves
+            a place to stay."
+
+        </div>
+
+        <div class="hero-buttons">
+
+            <button
+            class="hero-btn"
+            data-modal="gwenModal">
+
+                My Gwen
+
+            </button>
+
+            <button
+            class="hero-btn"
+            data-modal="quotesModal">
+
+                Katanya Zam
+
+            </button>
+
+            <button
+            class="hero-btn"
+            data-modal="galleryModal">
+
+                Gallery
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- PROFILE -->
+<!-- ========================= -->
+
+<section class="profile-section">
+
+    <div class="profile-card">
+
+        <div class="profile-image">
+
+            <img
+            src="assets/images/profile/profile.webp">
+
+        </div>
+
+        <div class="profile-info">
+
+            <h2>
+
+                Tentang Azzam
+
+            </h2>
+
+            <p>
+
+                Seorang yang percaya bahwa
+                setiap foto menyimpan cerita,
+                setiap pertemuan meninggalkan
+                makna, dan setiap kenangan
+                pantas memiliki tempat untuk
+                tetap hidup.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- PORTAL -->
+<!-- ========================= -->
+
+<section id="portal"
+class="portal">
+
+    <div
+    class="portal-card"
+    data-modal="gwenModal">
+
+        <div class="portal-icon">
+
+            <i class="fa-regular fa-heart"></i>
+
+        </div>
+
+        <h3>
+
+            My Gwen
+
+        </h3>
+
+        <p>
+
+            Sebuah ruang kecil
+            untuk seseorang yang
+            pernah menjadi bagian
+            dari cerita.
+
+        </p>
+
+    </div>
+
+    <div
+    class="portal-card"
+    data-modal="quotesModal">
+
+        <div class="portal-icon">
+
+            <i class="fa-solid fa-feather"></i>
+
+        </div>
+
+        <h3>
+
+            Katanya Zam
+
+        </h3>
+
+        <p>
+
+            Tempat semua tulisan
+            dan karya sederhana
+            disimpan.
+
+        </p>
+
+    </div>
+
+    <div
+    class="portal-card"
+    data-modal="galleryModal">
+
+        <div class="portal-icon">
+
+            <i class="fa-regular fa-image"></i>
+
+        </div>
+
+        <h3>
+
+            Gallery
+
+        </h3>
+
+        <p>
+
+            Potongan perjalanan
+            yang berhasil diabadikan.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- MY GWEN MODAL -->
+<!-- ===================================== -->
+
+<div id="gwenModal" class="modal">
+
+    <div class="modal-box">
+
+        <button class="closeModal">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <h2>
+
+            My Gwen
+
+        </h2>
+
+        <img
+        src="assets/images/mygwen/gwen-01.webp"
+        class="modal-cover">
+
+        <div class="poem">
+
+            <h3>
+
+                Senang Bisa Mengenalmu
+
+            </h3>
+
+            <br>
+
+            <p>
+
+Di perjalanan yang panjang,
+sering melelahkan,
+
+hadirmu seperti jeda yang tak diminta,
+namun selalu dibutuhkan,
+membuat langkah terasa ringan.
+
+Meski tujuan tak pernah kita sepakati bersama,
+aku belajar bahwa tidak semua pertemuan datang untuk tinggal.
+
+Sebagian hanya ingin mengajarkan bagaimana caranya merasa cukup tanpa harus memiliki.
+
+Maka, jika kelak arah membawa kita menjauh,
+aku akan tetap menyebut namamu sebagai bagian kecil dari hidupku.
+
+Karena semesta mempertemukan walau hanya sebentar.
+
+            </p>
+
+        </div>
+
+        <h3 class="album-title">
+
+            Memory Album
+
+        </h3>
+
+        <div class="gwen-gallery">
+
+            <img
+            src="assets/images/mygwen/gwen-01.webp">
+
+            <img
+            src="assets/images/mygwen/gwen-02.webp">
+
+            <img
+            src="assets/images/mygwen/gwen-03.webp">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- KATANYA ZAM -->
+<!-- ===================================== -->
+
+<div id="quotesModal"
+class="modal">
+
+    <div class="modal-box">
+
+        <button class="closeModal">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <h2>
+
+            Katanya Zam
+
+        </h2>
+
+        <div class="quote-list">
+
+            <div
+            class="quote-card"
+            data-modal="dirimuModal">
+
+                <h3>
+
+                    Dirimu Cantik
+
+                </h3>
+
+                <span>
+
+                    16-12-2025
+
+                </span>
+
+                <p>
+
+                    Duniaku dulu sebuah peta
+                    yang tersusun rapi...
+
+                </p>
+
+                <button>
+
+                    Read More
+
+                </button>
+
+            </div>
+
+            <div
+            class="quote-card"
+            data-modal="sunriseModal">
+
+                <h3>
+
+                    Sunrise
+
+                </h3>
+
+                <span>
+
+                    01-02-2025
+
+                </span>
+
+                <p>
+
+                    Kala itu apabila bulan
+                    telah usai menyinari malam...
+
+                </p>
+
+                <button>
+
+                    Read More
+
+                </button>
+
+            </div>
+
+            <div
+            class="quote-card"
+            data-modal="tentangmuModal">
+
+                <h3>
+
+                    Tentangmu
+
+                </h3>
+
+                <span>
+
+                    24-01-2025
+
+                </span>
+
+                <p>
+
+                    Telah kutanya pada senja...
+
+                </p>
+
+                <button>
+
+                    Read More
+
+                </button>
+
+            </div>
+
+            <div
+            class="quote-card"
+            data-modal="favoritModal">
+
+                <h3>
+
+                    Manusia Favorit
+
+                </h3>
+
+                <span>
+
+                    Tanpa Tanggal
+
+                </span>
+
+                <p>
+
+                    Bahagialah terus,
+                    kau yang pernah menjadi
+                    doa dalam setiap malamku...
+
+                </p>
+
+                <button>
+
+                    Read More
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- GALLERY MODAL -->
+<!-- ===================================== -->
+
+<div id="galleryModal"
+class="modal">
+
+    <div class="modal-box gallery-box">
+
+        <button class="closeModal">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <h2>
+
+            Gallery
+
+        </h2>
+
+        <div class="gallery-grid">
+
+            <img src="assets/images/gallery/gallery-01.webp">
+
+            <img src="assets/images/gallery/gallery-02.webp">
+
+            <img src="assets/images/gallery/gallery-03.webp">
+
+            <img src="assets/images/gallery/gallery-04.webp">
+
+            <img src="assets/images/gallery/gallery-05.webp">
+
+            <img src="assets/images/gallery/gallery-06.webp">
+
+            <img src="assets/images/gallery/gallery-07.webp">
+
+            <img src="assets/images/gallery/gallery-08.webp">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- FIND ME -->
+<!-- ===================================== -->
+
+<section id="social">
+
+    <div class="section-title">
+
+        <h2>
+
+            Find Me
+
+        </h2>
+
+        <p>
+
+            Beberapa tempat yang bisa
+            kamu kunjungi untuk menemukan
+            lebih banyak tentangku.
+
+        </p>
+
+    </div>
+
+    <div class="social-grid">
+
+        <a
+        href="https://www.instagram.com/azzmhnifsptra_?igsh=Y2tpZGJ3NG5iNnJm"
+        target="_blank"
+        class="social-card">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <h3>
+
+                Instagram
+
+            </h3>
+
+        </a>
+
+        <a
+        href="https://www.tiktok.com/"
+        target="_blank"
+        class="social-card">
+
+            <i class="fa-brands fa-tiktok"></i>
+
+            <h3>
+
+                TikTok
+
+            </h3>
+
+        </a>
+
+        <a
+        href="https://whatsapp.com/channel/0029VaoDw7gAInPqshCwSN41"
+        target="_blank"
+        class="social-card">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            <h3>
+
+                WhatsApp Channel
+
+            </h3>
+
+        </a>
+
+        <a
+        href="https://maps.app.goo.gl/zrwJG5Yvmfrzn8xAA"
+        target="_blank"
+        class="social-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>
+
+                Bekasi, Indonesia
+
+            </h3>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- LIGHTBOX -->
+<!-- ===================================== -->
+
+<div id="lightbox">
+
+    <span id="lightboxClose">
+
+        &times;
+
+    </span>
+
+    <img
+    id="lightboxImage">
+
+</div>
+
+<!-- ===================================== -->
+<!-- FOOTER -->
+<!-- ===================================== -->
+
+<footer>
+
+    © 2026 Azzam Hanif Putra B.
+
+    <br>
+
+    Every memory deserves a place to stay.
+
+</footer>
+
+<!-- ===================================== -->
+<!-- DIRIMU CANTIK -->
+<!-- ===================================== -->
+
+<div id="dirimuModal"
+class="modal">
+
+    <div class="modal-box">
+
+        <button class="closeModal">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <h2>
+
+            Dirimu Cantik
+
+        </h2>
+
+        <div class="poem">
+
+            <p>
+
+Duniaku dulu sebuah peta yang tersusun rapi.
+
+Aku hafal setiap nama kota,
+aku hafal dimana utara,
+dimana selatan.
+
+Aku tahu semua jalan pintas,
+duniaku terukur aman.
+
+Lalu,
+aku melihatmu dan peta di tanganku itu terasa usang,
+terasa bohong.
+
+Sebab bagaimana bisa,
+
+bagaimana bisa mataku melihat sebuah benua
+yang tidak ada di petaku?
+
+Bagaimana bisa aku melihat sebuah lautan
+yang warnanya tidak pernah punya nama.
+
+Sebuah pantai yang pasirnya tidak pernah tercatat.
+
+Orang-orang menyebutnya paras elok.
+
+Tapi aku menyebutnya penemuan.
+
+Momen dimana aku sadar,
+duniaku yang rapih itu ternyata belum rampung.
+
+Momen dimana aku dengan senang hati
+membakar peta lamaku.
+
+Dan mulai menggambar peta baruku.
+
+Yang dimulai darimu.
+
+            </p>
+
+            <br>
+
+            <small>
+
+                Bekasi,
+                16 Desember 2025
+
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- SUNRISE -->
+<!-- ===================================== -->
+
+<div id="sunriseModal"
+class="modal">
+
+    <div class="modal-box">
+
+        <button class="closeModal">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <h2>
+
+            Sunrise
+
+        </h2>
+
+        <div class="poem">
+
+            <p>
+
+Kala itu.
+
+Apabila bulan telah usai menyinari malam.
+
+Kau datang dengan anggun.
+
+Jika bertanya sebagus apa dirimu.
+
+Mungkin tak dapat kujelaskan secara lisan.
+
+Dan jika dituliskan.
+
+Mungkin tak cukup satu buku
+untuk menjelaskannya.
+
+            </p>
+
+            <br>
+
+            <small>
+
+                Bekasi,
+                1 Februari 2025
+
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- TENTANGMU -->
+<!-- ===================================== -->
+
+<div id="tentangmuModal"
+class="modal">
+
+    <div class="modal-box">
+
+        <button class="closeModal">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <h2>
+
+            Tentangmu
+
+        </h2>
+
+        <div class="poem">
+
+            <p>
+
+Telah kutanya pada senja.
+
+Dia menjawab,
+wajahmu.
+
+Telah kutanya pada rembulan.
+
+Dia menjawab,
+matamu.
+
+Telah kutanya pada bintang.
+
+Dia menjawab,
+senyummu.
+
+Kemana lagi harus kutanya?
+
+Bahkan,
+disetiap keindahan itu.
+
+Adalah kamu.
+
+Kucari ribuan kata.
+
+Kuhayati ribuan makna.
+
+Bahkan untuk kutulis tentangmu.
+
+Tak akan ada habisnya.
+
+            </p>
+
+            <br>
+
+            <small>
+
+                Bekasi,
+                24 Januari 2025
+
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- MANUSIA FAVORIT -->
+<!-- ===================================== -->
+
+<div id="favoritModal"
+class="modal">
+
+    <div class="modal-box">
+
+        <button class="closeModal">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <h2>
+
+            Manusia Favorit
+
+        </h2>
+
+        <div class="poem">
+
+            <p>
+
+Bahagialah terus.
+
+Kau yang pernah menjadi doa
+dalam setiap malamku.
+
+Aku rasa.
+
+Tak ada lagi harapan
+untuk kita berjalan
+di jalan yang sama.
+
+Takdir telah menulis kisah ini
+dengan tinta yang berbeda.
+
+Membiarkan aku mencintaimu dari jauh.
+
+Tanpa pernah benar-benar memiliki.
+
+Aku pernah berkhayal.
+
+Bahwa semesta akan berpihak.
+
+Bahwa di suatu waktu.
+
+Aku bisa menggenggammu tanpa ragu.
+
+Namun kenyataan mentertawakanku.
+
+Mengajarkanku bahwa
+tidak semua cinta harus dimiliki.
+
+Tidak semua cinta harus terbalas.
+
+Kini aku memilih diam.
+
+Membiarkan rasa ini tetap bersembunyi
+dalam lorong-lorong hatiku.
+
+Bukan karena aku menyerah.
+
+Tapi karena aku sadar.
+
+Bahwa kebahagiaanmu
+lebih penting daripada egoku.
+
+See you,
+manusia favoritku.
+
+Semoga semesta selalu memelukmu
+dengan hangat.
+
+Meski bukan aku yang ada di sisimu.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
